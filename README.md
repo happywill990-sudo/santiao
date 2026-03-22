@@ -30,5 +30,11 @@
 ## 备份前自检
 备份或推送前，先看：
 - `BACKUP_CHECKLIST.md`
+- `scripts/pre-push-check.sh`
 
 核心原则就一句：**先看 staged diff，再 push。**
+
+### 快速使用
+```bash
+./scripts/pre-push-check.sh
+```

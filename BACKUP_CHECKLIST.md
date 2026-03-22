@@ -125,6 +125,7 @@ git status --short
 git add <明确文件>
 git diff --cached --name-status
 git diff --cached
+./scripts/pre-push-check.sh
 git commit -m "<清晰提交信息>"
 git push
 ```
