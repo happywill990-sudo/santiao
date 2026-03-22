@@ -1,0 +1,28 @@
+# Runtime / local state
+.git/
+.openclaw/
+.clawhub/
+logs/
+*.log
+*.tar.gz
+
+# Secrets / local tool config
+TOOLS.md
+.env
+.env.*
+
+# Generated / scratch
+plan.md
+memory/plan.md
+memory/archive/
+memory/weekly/
+memory/*.txt
+memory/*.json
+memory/*.log
+memory/*.sh
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
