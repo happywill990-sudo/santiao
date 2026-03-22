@@ -20,7 +20,7 @@
 - 微信消息汇总：待八万在 Windows 上跑自动化
 - 自建 VPS 翻墙：研究中，待 Will 确认方案
 - 备份实例 openclawyunwei：待配置飞书
-- 同机实例大壮：已部署 profile=OCCoding，workspace=/home/w/OCCoding，端口 19789，当前未接飞书
+- 同机实例大壮：已部署 profile=OCCoding，workspace=/home/w/OCCoding，端口 19789，飞书已打通；它是另一套独立 OpenClaw 实例，不是本实例内 session。后续与它协作不能直接用内部 sessions_send，优先考虑飞书群或本机文件桥
 
 ---
 *最后更新：2026-03-16
